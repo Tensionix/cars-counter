@@ -10,13 +10,13 @@
 
 **Version 1.0.1** · 2026-12-16 · 60.2 MB
 
-- [Direct download](https://dl.audion.dev/cars-counter/1.0.1/Audion_Cars_Counter_v1.0.1_Full.zip) — unmetered, no rate limits
+- [Direct download](https://dl.audion.dev/cars-counter/1.0.1/Audion_Cars_Counter_v1.0.1.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/cars-counter) — every version and how to install
 - [GitHub release](https://github.com/Tensionix/cars-counter/releases/tag/v1.0.1)
 
 <p align="center"><img src="Docs/screenshot.png" alt="The program window" width="560"></p>
 
-`SHA-256: b44742c268803214b010d9f84bb397900bf7049b715958b46efb80a40e57b6eb`
+`SHA-256: 4324c9cd17d0b188decacf21ed0a7ef85321151efe05a5a4b1492f87fe8de9d3`
 
 ---
 
