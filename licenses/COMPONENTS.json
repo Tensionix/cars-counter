@@ -1,10 +1,46 @@
 {
   "schema": "audion.build_licenses.components.v1",
-  "generated_utc": "2026-10-12T15:23:59Z",
+  "project_license": "Apache-2.0",
+  "generated_utc": "2026-12-16T13:49:00Z",
   "project_id": "audion-cars-counter",
   "project_name": "Audion Cars Counter",
   "scan_root": ".",
   "components": [
+    {
+      "id": "audion-cars-open-03",
+      "name": "Audion Cars open-03",
+      "normalized_name": "audion-cars-open-03",
+      "version": "03",
+      "license_summary": "Apache-2.0",
+      "license_expression": "Apache-2.0",
+      "linkage": "data",
+      "source_kind": "model-weights",
+      "bundled": true,
+      "optional_runtime": false,
+      "provider": "Audion",
+      "artifact_sha256": "817bbaad9be3ba716a0fcac112f2363f741ec459c74da42646e331cbc32e6e09",
+      "artifact_path": "system_core/nets/open-03.pt",
+      "obligation_class": "permissive",
+      "redistributable": true,
+      "source_reference": {
+        "type": "model",
+        "url": "system_core/nets/README.md",
+        "version": "03"
+      },
+      "legal_documents": [
+        {
+          "sha256": "b002e73c010621a2cec6d56182121ca02cb77ac593e6971690b85d519fae2027",
+          "display_name": "Audion Cars open-03 — provenance",
+          "source_path": "config/model_assets.json",
+          "raw_size": 246
+        }
+      ],
+      "metadata": {
+        "provenance": "Audion weights. Beeldmateriaal Nederland via PDOK (CC BY 4.0), Estonian Land and Spatial Development Board (open data licence, 2026-10-09), Geobasis NRW (DL-DE-Zero-2.0). Imagery not included. See Docs/README_EN.md and system_core/nets/README.md.",
+        "training": "Trained from scratch on 2,334 marked cars in 272 patches from 22 aerial photographs."
+      },
+      "license_fingerprint": "417bc1ddee10b336fbe80103d62ca0a605fe65c0a6c77fc22c848fbdfe3f6bc6"
+    },
     {
       "id": "audion-launcher",
       "name": "Audion launcher",
@@ -17,7 +53,7 @@
       "bundled": true,
       "optional_runtime": false,
       "provider": "",
-      "artifact_sha256": "1f52224d3d4fa169e50e8cd40c748dd73f8f4cd0728f5e07e7cf5cb96500a85e",
+      "artifact_sha256": "f5dd1005ce283eaf09980e065679d9973f19cd4efc24059afe0f1481cbc6c76a",
       "artifact_path": "Start.exe",
       "obligation_class": "permissive",
       "redistributable": true,
@@ -816,7 +852,7 @@
       "id": "nuget-microsoft.netcore.app.runtime.win-x64",
       "name": "Microsoft.NETCore.App.Runtime.win-x64",
       "normalized_name": "microsoft-netcore-app-runtime-win-x64",
-      "version": "10.0.12",
+      "version": "10.0.16",
       "license_summary": "MIT",
       "license_expression": "MIT",
       "linkage": "dynamic_library",
@@ -831,21 +867,21 @@
       "source_reference": {
         "type": "upstream_pin",
         "url": "https://github.com/dotnet/dotnet",
-        "version": "10.0.12",
-        "commit": "95017c711e6afc1085133d440e42b4bd78155701"
+        "version": "10.0.16",
+        "commit": "70751fcf866e05a69b085a8d9e233b5da81aef80"
       },
       "legal_documents": [
         {
           "sha256": "cfc21f5e8bd655ae997eec916138b707b1d290b83272c02a95c9f821b8c87310",
           "display_name": "LICENSE.TXT",
-          "source_path": "nuget/Microsoft.NETCore.App.Runtime.win-x64/10.0.12/LICENSE.TXT",
+          "source_path": "nuget/Microsoft.NETCore.App.Runtime.win-x64/10.0.16/LICENSE.TXT",
           "raw_size": 1139
         },
         {
-          "sha256": "c6926930d0181fa515076603e1305461b1bce5275a8b35337d75d2eef3acad4a",
+          "sha256": "5ed09a1ca2a44d77d205c5d0a07dced30ca4fb95bd1874760ba646e8c3c7daff",
           "display_name": "THIRD-PARTY-NOTICES.TXT",
-          "source_path": "nuget/Microsoft.NETCore.App.Runtime.win-x64/10.0.12/THIRD-PARTY-NOTICES.TXT",
-          "raw_size": 78041
+          "source_path": "nuget/Microsoft.NETCore.App.Runtime.win-x64/10.0.16/THIRD-PARTY-NOTICES.TXT",
+          "raw_size": 83209
         }
       ],
       "metadata": {
@@ -854,9 +890,9 @@
         ],
         "runtime_pack": true,
         "copyright": "© Microsoft Corporation. All rights reserved.",
-        "nuget": "https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64/10.0.12"
+        "nuget": "https://www.nuget.org/packages/Microsoft.NETCore.App.Runtime.win-x64/10.0.16"
       },
-      "license_fingerprint": "cedbe796343121b119bc022839827dadce16619abe9ae08ad9b3d65b240af93c"
+      "license_fingerprint": "432986ee6055f5426f9bac07fe6f999dc42f6bf908f1f0f49a16b93f790fe4e2"
     },
     {
       "id": "embedded-simple-icons",

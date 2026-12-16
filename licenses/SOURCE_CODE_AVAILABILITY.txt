@@ -8,6 +8,12 @@ record and does not replace review of the applicable license terms.
 
 BUNDLED COMPONENTS WITH SOURCE REFERENCES
 --------------------------------------------------------------------------------
+Component: Audion Cars open-03
+Version/profile: 03
+Method: model
+version: 03
+url: system_core/nets/README.md
+
 Component: Avalonia
 Version/profile: 12.1.3
 Method: upstream_pin
@@ -123,9 +129,9 @@ version: 0.11.6
 url: https://github.com/kekekeks/MicroCom
 
 Component: Microsoft.NETCore.App.Runtime.win-x64
-Version/profile: 10.0.12
+Version/profile: 10.0.16
 Method: upstream_pin
-version: 10.0.12
+version: 10.0.16
 url: https://github.com/dotnet/dotnet
 
 Component: Simple Icons

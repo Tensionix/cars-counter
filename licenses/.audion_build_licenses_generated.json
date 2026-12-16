@@ -1,7 +1,7 @@
 {
   "schema": "audion.build_licenses.generated_marker.v1",
-  "generated_utc": "2026-10-12T15:23:59Z",
-  "run_id": "20261012T152359Z_audion-cars-counter_a4a1382f",
+  "generated_utc": "2026-12-16T13:49:00Z",
+  "run_id": "20261216T134859Z_audion-cars-counter_ad1220e8",
   "managed_files": [
     "THIRD_PARTY_NOTICES.txt",
     "SOURCE_CODE_AVAILABILITY.txt",
