@@ -5,17 +5,18 @@
   <a href="https://audion.dev/downloads/cars-counter"><img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0b6db8?style=flat-square&logo=windows&logoColor=white"></a>
   <a href="https://github.com/Tensionix/cars-counter/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tensionix/cars-counter?style=flat-square&label=release&color=2a7488"></a>
   <a href="https://github.com/Tensionix/cars-counter/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Tensionix/cars-counter/total?style=flat-square&label=downloads&color=5fd08a"></a>
-  <a href="https://github.com/Tensionix/cars-counter/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/cars-counter?style=flat-square&color=5fd08a&logo=apache&logoColor=white&cacheSeconds=3600"></a>
+  <a href="https://github.com/Tensionix/cars-counter/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/Tensionix/cars-counter?style=flat-square&color=5fd08a&cacheSeconds=3600"></a>
 </p>
 
-**Version 1.0.0** · 2026-10-12 · 59.9 MB
+**Version 1.0.1** · 2026-12-16 · 60.2 MB
 
-- [Direct download](https://audion.dev/get/cars-counter/1.0.0/Audion_Cars_Counter_v1.0.0_Full.zip) — unmetered, no rate limits
+- [Direct download](https://dl.audion.dev/cars-counter/1.0.1/Audion_Cars_Counter_v1.0.1_Full.zip) — unmetered, no rate limits
 - [Project page](https://audion.dev/downloads/cars-counter) — every version and how to install
+- [GitHub release](https://github.com/Tensionix/cars-counter/releases/tag/v1.0.1)
 
 <p align="center"><img src="Docs/screenshot.png" alt="The program window" width="560"></p>
 
-`SHA-256: 41bd4a1404fb20c3389d8c0740736d874c541fc9779786ac62ed428e26462b71`
+`SHA-256: b44742c268803214b010d9f84bb397900bf7049b715958b46efb80a40e57b6eb`
 
 ---
 
